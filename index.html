@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هنر شعر فارسی — مصرع دوم را بسرایید</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600&family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5EEDC; --card:#FBF7EA; --ink:#1B2A4A; --muted:#6B6A66; --lapis:#1F3B73; --lapis-d:#16294F;
+  --gold:#B8901E; --gold-l:#D9B54A; --turq:#1F8C86; --err:#9C3328; --pat:.16;
+  --nasta:'Noto Nastaliq Urdu','Vazirmatn',serif; --font:'Vazirmatn',Tahoma,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#0E1830; --card:#142243; --ink:#EFE7D2; --muted:#A9AEBB; --lapis:#2A4C93; --lapis-d:#0B1427; --gold:#D9B54A; --gold-l:#EBCB6B; --turq:#44B8B0; --err:#F29A8C; --pat:.10}
+}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;font-family:var(--font);color:var(--ink);line-height:1.9;font-size:17px}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:var(--pat);
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'><g fill='none' stroke='%23B8901E' stroke-width='1'><rect x='22' y='22' width='44' height='44'/><rect x='22' y='22' width='44' height='44' transform='rotate(45 44 44)'/><circle cx='44' cy='44' r='7'/></g></svg>") 0 0/88px 88px}
+.band{height:16px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='16'><rect width='32' height='16' fill='%231F3B73'/><path d='M16 2 L25 8 L16 14 L7 8Z' fill='%23D9B54A'/></svg>") repeat-x;border-bottom:2px solid var(--gold)}
+main{max-width:780px;margin:0 auto;padding:30px 16px 48px}
+
+/* header: a small "sarlowh" (illuminated heading) */
+.sarlowh{position:relative;text-align:center;background:var(--lapis);color:#F6EBC8;border-radius:90px 90px 14px 14px/ 60px 60px 14px 14px;padding:34px 22px 26px;
+  box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--gold)}
+.sarlowh::before{content:"";position:absolute;inset:8px;border:1px solid var(--gold-l);border-radius:inherit;opacity:.8;pointer-events:none}
+.eyebrow{font-weight:600;letter-spacing:.04em;color:var(--gold-l);font-size:15px}
+h1{font:600 clamp(26px,5vw,38px)/2.1 var(--nasta);margin:2px 0 0;color:#FFF5D6}
+.lead{margin:6px auto 0;max-width:30em;color:#E6DDBE;font-size:16px}
+.orn{display:flex;align-items:center;gap:12px;color:var(--gold);margin:28px 0 8px;font-size:18px}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+
+label.q{display:block;font-weight:600;color:var(--lapis);margin-bottom:2px}
+@media (prefers-color-scheme:dark){label.q{color:var(--gold-l)}}
+.field{display:flex;gap:10px;align-items:flex-end;border-bottom:2px solid var(--gold)}
+#first{flex:1;border:0;background:transparent;font:600 clamp(19px,3.4vw,25px)/1.7 var(--font);color:var(--ink);padding:6px 0;min-width:0}
+#first:focus{outline:none}
+.field:focus-within{border-bottom-color:var(--turq)}
+button{font:600 16px var(--font);cursor:pointer;border-radius:8px;padding:9px 20px;border:1.5px solid var(--lapis);background:transparent;color:var(--lapis)}
+@media (prefers-color-scheme:dark){button{border-color:var(--gold-l);color:var(--gold-l)}}
+button.primary{background:var(--lapis);color:#FBF1CF;border-color:var(--gold)}
+button:hover:not(:disabled){filter:brightness(1.1)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,input:focus-visible+.beyt{outline:3px solid var(--turq);outline-offset:3px}
+
+.sug{margin:14px 0 0;color:var(--muted);font-size:15px}
+.sug .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.sug .row button{font-weight:400;font-size:14.5px;padding:3px 14px 3px 12px;border:1px solid var(--gold);border-radius:6px;background:var(--card);color:var(--ink);line-height:1.8}
+.sug .row button::before{content:"◆";color:var(--gold);font-size:9px;margin-inline-end:7px;vertical-align:middle}
+.sug .tools{display:flex;gap:14px;margin-top:8px}
+.sug .tools button{border:0;padding:0;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px;color:var(--turq)}
+
+.msg{min-height:1.9em;margin:16px 0 0;color:var(--muted)}
+.msg.err{color:var(--err)}
+fieldset{border:0;margin:22px 0 0;padding:0}
+legend{font-weight:600;color:var(--lapis);margin-bottom:8px;padding:0}
+@media (prefers-color-scheme:dark){legend{color:var(--gold-l)}}
+
+/* a beyt in the classic two-column manuscript layout */
+.opt{display:block;position:relative;margin:0 0 12px}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.beyt{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:12px 22px;background:var(--card);border:1px solid var(--gold);border-radius:4px;
+  outline:1px solid var(--gold);outline-offset:-6px;transition:background .15s,color .15s}
+.beyt span{font:400 clamp(16px,2.6vw,19px)/2.35 var(--nasta);padding-block:4px}
+.beyt span:first-child{color:var(--muted)}
+.beyt span:last-child{font-weight:600}
+.beyt i{font-style:normal;color:var(--gold);font-size:15px}
+.opt:hover .beyt{border-color:var(--turq)}
+.opt input:checked+.beyt{background:var(--lapis);color:#FFF5D6;outline-color:var(--gold-l);border-color:var(--gold-l)}
+.opt input:checked+.beyt span:first-child{color:#E6DDBE}
+.opt input:checked+.beyt i{color:var(--gold-l)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.actions .link{border:0;text-decoration:underline;text-underline-offset:4px;padding-inline:6px;margin-inline-start:auto;color:var(--turq)}
+.thanks{margin:24px 0 0;padding:14px 20px;border:1px solid var(--gold);border-inline-start:6px solid var(--turq);background:var(--card);border-radius:4px}
+footer{margin-top:40px;color:var(--muted);font-size:14px;text-align:center}
+footer .orn{margin:0 0 10px}
+[hidden]{display:none!important}
+@media (max-width:560px){
+  .beyt{grid-template-columns:1fr;gap:0;text-align:center;padding:10px 14px}
+  .beyt i{display:block;margin:0 auto;line-height:1}
+  .sarlowh{border-radius:60px 60px 12px 12px/40px 40px 12px 12px;padding:28px 14px 20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<main>
+  <header class="sarlowh">
+    <div class="eyebrow">هنر شعر فارسی</div>
+    <h1>مصرع دوم را بسرایید</h1>
+    <p class="lead">مصرع اول را بنویسید؛ مدل پنج مصرع دوم پیشنهاد می‌دهد. همهٔ کار روی دستگاه خودتان انجام می‌شود.</p>
+  </header>
+  <p class="msg" id="load" role="status">در حال بارگذاری مدل… (بار اول چند ده مگابایت دانلود می‌شود)</p>
+
+  <form id="form" autocomplete="off">
+    <label class="q" for="first">مصرع اول</label>
+    <div class="field">
+      <input id="first" maxlength="100" placeholder="مثلاً: بهار آمد و گل در چمن شکوفا شد" required>
+      <button class="primary" id="go" type="submit" disabled>بسرا</button>
+    </div>
+    <div class="sug">حوصلهٔ نوشتن ندارید؟ یکی از این مصرع‌ها را بزنید:
+      <div class="row" id="chips"></div>
+      <div class="tools"><button type="button" id="more">نمونه‌های دیگر</button><button type="button" id="rand">🎲 یکی برایم انتخاب کن</button></div>
+    </div>
+  </form>
+  <p class="msg" id="msg" role="status" aria-live="polite"></p>
+
+  <section id="results" hidden>
+    <div class="orn" aria-hidden="true">❖</div>
+    <fieldset id="opts"><legend>کدام مصرع دوم را می‌پسندید؟</legend></fieldset>
+    <div class="actions" id="actions">
+      <button class="primary" id="pick" disabled>این بیت را انتخاب می‌کنم</button>
+      <button id="none">هیچ‌کدام خوب نیست</button>
+      <button class="link" id="again">پیشنهادهای جدید</button>
+    </div>
+  </section>
+  <p class="thanks" id="thanks" hidden>انتخاب شما ثبت شد. ممنون! مصرع دیگری بنویسید.</p>
+
+  <footer><div class="orn" aria-hidden="true">❖</div><span id="privacy">مصرعی که می‌نویسید فقط در مرورگر شما پردازش می‌شود و جایی ذخیره یا ارسال نمی‌شود.</span></footer>
+</main>
+<div class="band" aria-hidden="true"></div>
+<script src="site-config.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const VOTE=(window.SITE_CONFIG||{}).VOTE_ENDPOINT||'';
+let gen=null,busy=false,ready=false,worker=null,seq=0,pending={},SHOW=null,version='';
+let EX=["بهار آمد و گل در چمن شکوفا شد","جهان به چشم خردمند قصه‌ای گذراست","به زیر سایه این سرو پیر نشستم","دلم هوای تو دارد در این غروب غریب"];
+const key=t=>t.replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[\u200c\s]/g,'');
+function msg(t,err){const m=$('msg');m.textContent=t||'';m.className='msg'+(err?' err':'')}
+function lock(b){busy=b;$('go').disabled=b||!ready;$('again').disabled=b||!ready;$('pick').disabled=b||!document.querySelector('#opts input:checked');$('none').disabled=b}
+function call(type,payload){return new Promise((res,rej)=>{const id=++seq;pending[id]={res,rej};worker.postMessage({id,type,payload})})}
+function startWorker(){
+  worker=new Worker('worker.js');
+  worker.onmessage=e=>{const {id,ok,result,error}=e.data;const p=pending[id];if(!p)return;delete pending[id];ok?p.res(result):p.rej(new Error(error))};
+  worker.onerror=e=>{$('load').textContent='خطا در راه‌اندازی مدل: '+(e.message||'');$('load').className='msg err'};
+  call('init',{base:'model/'}).then(r=>{ready=true;version=r.version;$('load').hidden=true;lock(false)}).catch(e=>{$('load').textContent='بارگذاری مدل ناموفق بود: '+e.message;$('load').className='msg err'});
+}
+if(!VOTE){$('pick').hidden=true;$('none').hidden=true;$('opts').querySelector('legend').textContent='پیشنهادهای مدل'}
+function render(d){
+  gen=d; const box=$('opts'); box.querySelectorAll('.opt').forEach(e=>e.remove());
+  d.candidates.forEach((c,i)=>{
+    const l=document.createElement('label'); l.className='opt';
+    if(VOTE){const inp=document.createElement('input'); inp.type='radio'; inp.name='c'; inp.value=i; inp.addEventListener('change',()=>{$('pick').disabled=false}); l.append(inp)}
+    const b=document.createElement('div'); b.className='beyt';
+    const a=document.createElement('span'); a.textContent=d.first; const o=document.createElement('i'); o.textContent='❖'; o.setAttribute('aria-hidden','true');
+    const s=document.createElement('span'); s.textContent=c;
+    b.append(a,o,s); l.append(b); box.append(l);
+  });
+  $('results').hidden=false; $('thanks').hidden=true; $('pick').disabled=true;
+}
+async function generate(){
+  const first=$('first').value.trim().replace(/\s+/g,' ');
+  if(!first||busy||!ready) return;
+  if(SHOW){
+    const hit=SHOW.find(x=>key(x.first)===key(first));
+    if(!hit){msg('در این نسخه فقط مصرع‌های نمونه نمایش داده می‌شوند. یکی از نمونه‌ها را بزنید.',true);return}
+    render({first:hit.first,candidates:hit.candidates.slice().sort(()=>Math.random()-.5)}); msg(''); return;
+  }
+  if(first.split(' ').length<2||first.length>100){msg('مصرع باید دست‌کم دو کلمه و حداکثر ۱۰۰ نویسه باشد.',true);return}
+  if(!/^[\u0600-\u06FF\u200c\s،؛؟!.\-«»()]+$/.test(first)){msg('فقط متن فارسی بنویسید.',true);return}
+  lock(true); msg('در حال سرودن…');
+  try{
+    const c=await call('generate',{first,n:5});
+    if(c.length<2) throw new Error('مدل پیشنهاد قابل‌استفاده‌ای نساخت. مصرع دیگری امتحان کنید.');
+    c.sort(()=>Math.random()-.5); render({first,candidates:c}); msg('');
+  }catch(e){msg(e.message,true)}
+  lock(false);
+}
+async function vote(choice){
+  if(!gen||busy||!VOTE) return; lock(true);
+  try{
+    let sid=localStorage.getItem('sid'); if(!sid){sid=crypto.randomUUID();localStorage.setItem('sid',sid)}
+    await fetch(VOTE,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({sid,first:gen.first,candidates:gen.candidates,choice,model_version:version,ts:new Date().toISOString()})});
+    gen=null;$('results').hidden=true;$('thanks').hidden=false;$('first').value='';$('first').focus();msg('');
+  }catch(e){msg('ثبت انتخاب ناموفق بود.',true)}
+  lock(false);
+}
+/* suggestions: a big pool, 8 shown at a time */
+const SHOWN=8; let shown=[];
+function pick(k,avoid){const a=EX.filter(x=>!(avoid||[]).includes(x)).sort(()=>Math.random()-.5);return a.slice(0,k)}
+function useExample(t){$('first').value=t;generate()}
+function chips(){shown=pick(SHOWN,shown);if(shown.length<SHOWN)shown=pick(SHOWN);const c=$('chips');c.textContent='';shown.forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',()=>useExample(t));c.append(b)})}
+$('form').addEventListener('submit',e=>{e.preventDefault();generate()});
+$('again').addEventListener('click',generate);
+$('more').addEventListener('click',chips);
+$('rand').addEventListener('click',()=>{useExample(pick(1)[0])});
+$('pick').addEventListener('click',()=>{const c=document.querySelector('#opts input:checked');if(c)vote(+c.value)});
+$('none').addEventListener('click',()=>vote(null));
+if(VOTE) $('privacy').textContent='مصرع شما در مرورگر پردازش می‌شود؛ فقط اگر «انتخاب» را بزنید، مصرع و انتخابتان بدون نام برای بهبود مدل ارسال می‌شود (با یک شناسهٔ ناشناس).';
+async function boot(){
+  try{const r=await fetch('prompts.json');if(r.ok)EX=await r.json()}catch(e){}
+  chips();
+  let live=false;
+  try{ live=(await fetch('model/config.json')).ok }catch(e){}
+  if(live){ startWorker(); return }
+  try{
+    const r=await fetch('examples.json'); if(!r.ok) throw 0;
+    SHOW=await r.json(); EX=SHOW.map(x=>x.first); ready=true; lock(false); chips();
+    $('load').textContent='این‌ها نمونه‌هایی‌اند که از پیش با مدل تولید شده‌اند. یکی از مصرع‌ها را بزنید.'; $('first').placeholder='یکی از نمونه‌ها را بزنید';
+    $('privacy').textContent='این صفحه هیچ داده‌ای از شما ذخیره یا ارسال نمی‌کند.';
+  }catch(e){ $('load').textContent='فایل examples.json پیدا نشد (README را ببینید).'; $('load').className='msg err' }
+}
+boot();
+</script>
+</body>
+</html>
