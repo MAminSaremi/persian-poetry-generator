@@ -3,9 +3,9 @@
 **From an Encoder–Decoder LSTM with attention to a Transformer-based Persian poetry generator.**
 
 Author: Mohammad Amin Saremi · [github.com/MAminSaremi](https://github.com/MAminSaremi)
-you can try it on https://maminsaremi.github.io/persian-poetry-generator/
----
 
+---
+you can try it on https://maminsaremi.github.io/persian-poetry-generator/
 ## Overview
 
 This project builds a language model that tries to write poetry in the style of **Saadi**, the 13th-century Persian poet. Given the **first hemistich** (*mesra*) of a couplet (*beyt*), the model generates the **second hemistich**.
